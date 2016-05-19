@@ -6,4 +6,4 @@ ExtJs methods can  be intellisened on ExJS web applications on Google Chrome bro
 
 We can get ExtJs "Ext.ComponentQuery.query("combobox")  to get collection of all comboboxes on web page
 
-The detailed usage of code is shown in code attached on this repository link
+The detailed usage of code is shown in code attached on this repository: [Link](https://github.com/prasannarhegde2015/StudyJavaSeleniumTestNG/blob/master/CalcTestAndroid/src/Android/Extjsjquery.java)
